@@ -1,0 +1,62 @@
+## TODO
+_pořadí určuje důležitost_
+
+ - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/`
+ - Polyfill pro browsery nativně nepodporující `input type=”date”`
+ - Uzavřené registrace budou mít možnost potvrzení pracovníkem registrace jako “Schválené”
+ - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email s těmito informacemi
+ - Logování Exceptions do logu při vypnutím debuggu
+ - Přidat přezdívku mezi údaje
+ - **diskuze** - Implementovat korektně modály
+ - Schvalování registrací pracovníkem na jeden klik
+ - **diskuze** - Dát pryč page “login only”
+ - Generování zdravotnických informací pro předání zdravotníkům na akci
+ - Generování údajů místa bydliště pro logistiku
+ - Automatické párování plateb
+   - Zatím to vypadá na chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
+ - Generování Badges s danými informacemi
+ - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
+ - Multilanguage (čeština + angličtina + ?maďarština)
+ - refactor souboru `routes.php` -> inspirace https://www.reddit.com/r/PHP/comments/3w4c5k/slim_3_whats_the_best_way_to_organize_routes/
+ - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
+ - *diskuze* - nabalíčkování jednotlivých modulů pro použití dalšími projekty
+ - Další druhy účastníků
+   - Guests, Core Team, Contingent Chief, Registration Chief, Staff ...
+ - *diskuze* - poskytování možnosti výběru programů
+ - Pořešení rolí slušněji než teď - pomocí roles-permissions
+ - Migrace na Azure
+   - K tomu nastavit CI
+ - Poksytování jako služba - každý má možnost si zaregistrovat svou akci v KISSJ a použít ji
+ - Přidání vlastního CSS (jednoho souboru), které upraví UI podle akce
+
+## Implementováno
+ - Účastník se registruje přes svůj email + na email přijde přihlašovací link
+ - Účastník se přihlašuje vložením emailu a dostáním přihlašovacího linku
+ - Účastník se může odhlásit
+ - Účastník si může při registraci vybrat z možností Patrol Leader nebo IST
+ - Účastník se po přihlášení dostance na “dashboard” - stránku, kde vidí vše podstatné
+ - Dashboard zobrazuje účastníkovy jeho informace
+ - Patrol Leader + IST může editovat svoje informace, které se ukládají do DB
+ - Údaje účastníka jsou validovány back-endem
+ - Patrol Leader může vkládat nové participanty s jejich údaji
+ - Participantů nemůže být více než daný počet z nastavení (9)
+ - Údaje participantů jsou validovány front-endem
+ - Údaje účastníka jsou validovány back-endem
+ - Patrol Leader může editovat stávající participanty
+ - Údaje účastníka jsou validovány back-endem
+ - Patrol Leader může mazat stávající participanty
+ - Registrace může být akcí účastníka “Uzavřena” - proběhnou kontroly uzavření a změní se status registrace
+   - Jsou zadány kompletní údaje (jsou správně vyplněné všechny povinné položky)
+   - U Patrol Leadera zkontrolovaný min/max počet Participantů s kompletními údaji
+   - Není uzavřeno více než daný počet účastníků v kategorii (IST a PL zvlášť)
+ - Pri uzavřené registraci uživatel nemůže měnit data (ani přímo přes api)
+ - Registrace obsahuje barevný pás, který graficky naznačuje, kde se účastník v procesu registrace nachází
+ - Účastníky provází velký text, který jasně vypisuje, jaký má být pro uživatele následující krok v procesu registrace
+ - Možnost editace všech dat účastníků registračním pracovníkem
+ - Aplikace má navrhnuté, implementované a otestované UX (uvidí ho pár lidí a něco k tomu řeknou :)
+ - Aplikace korektně odesílá maily
+ - Maily jsou hezky stylované
+ - Aplikace má nasazené Google Analytics
+ - Aplikace loguje uzavření registrace, schválení, payment
+ - Aplikace má nasazené a otestované https pro všechny odkazy i maily
+ - Aplikace má nofollow pro search engines

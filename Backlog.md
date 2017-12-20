@@ -1,19 +1,19 @@
 ## TODO
 _pořadí určuje důležitost_
 
- - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/`
- - Polyfill pro browsery nativně nepodporující `input type=”date”`
- - Uzavřené registrace budou mít možnost potvrzení pracovníkem registrace jako “Schválené”
- - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email s těmito informacemi
- - Logování Exceptions do logu při vypnutím debuggu
+ - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
+ - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
+ - Automatické párování plateb @peci1
+   - Zatím to vypadá na chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
+ - Uzavřené registrace budou mít možnost potvrzení pracovníkem registrace jako “Schválené” @tomtomklima
+ - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email s těmito informacemi @tomtomklima
+ - Logování Exceptions do logu při vypnutím debuggu @tomtomklima
  - Přidat přezdívku mezi údaje
- - **diskuze** - Implementovat korektně modály
- - Schvalování registrací pracovníkem na jeden klik
+ - **diskuze** - Implementovat korektně modály @Cactucs
+ - Schvalování registrací pracovníkem na jeden klik @tomtomklima
  - **diskuze** - Dát pryč page “login only”
  - Generování zdravotnických informací pro předání zdravotníkům na akci
  - Generování údajů místa bydliště pro logistiku
- - Automatické párování plateb
-   - Zatím to vypadá na chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
  - Generování Badges s danými informacemi
  - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
  - Multilanguage (čeština + angličtina + ?maďarština)

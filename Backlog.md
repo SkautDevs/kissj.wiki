@@ -12,7 +12,6 @@ _pořadí určuje důležitost_
  - **diskuze** - Implementovat korektně modály @Cactucs
  - Schvalování registrací pracovníkem na jeden klik @tomtomklima
  - **diskuze** - Dát pryč page “login only”
- - Generování zdravotnických informací pro předání zdravotníkům na akci
  - Generování údajů místa bydliště pro logistiku
  - Generování Badges s danými informacemi
  - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
@@ -61,3 +60,4 @@ _pořadí určuje důležitost_
  - Aplikace má nasazené a otestované https pro všechny odkazy i maily
  - Aplikace má nofollow pro search engines
  - Přepínání do test módu na jeden feature switch
+ - Generování zdravotnických informací pro předání zdravotníkům na akci

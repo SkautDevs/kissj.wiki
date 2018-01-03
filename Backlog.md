@@ -7,7 +7,6 @@ _pořadí určuje důležitost_
    - Zatím to vypadá na chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
  - Uzavřené registrace budou mít možnost potvrzení pracovníkem registrace jako “Schválené” @tomtomklima
  - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email s těmito informacemi @tomtomklima
- - přepínání do test módu na jeden feature switch
  - Logování Exceptions do logu při vypnutém debuggu @tomtomklima
  - Přidat přezdívku mezi údaje
  - **diskuze** - Implementovat korektně modály @Cactucs
@@ -61,3 +60,4 @@ _pořadí určuje důležitost_
  - Aplikace loguje uzavření registrace, schválení, payment
  - Aplikace má nasazené a otestované https pro všechny odkazy i maily
  - Aplikace má nofollow pro search engines
+ - Přepínání do test módu na jeden feature switch

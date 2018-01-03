@@ -4,7 +4,8 @@ _pořadí určuje důležitost_
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
  - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
  - Automatické párování plateb @peci1
-   - Zatím to vypadá na chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
+   - Chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
+   - Parsování hotové, teď je v procesu párování.
  - Uzavřené registrace budou mít možnost potvrzení pracovníkem registrace jako “Schválené” @tomtomklima
  - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email s těmito informacemi @tomtomklima
  - Logování Exceptions do logu při vypnutém debuggu @tomtomklima

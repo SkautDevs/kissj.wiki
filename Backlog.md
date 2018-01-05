@@ -6,22 +6,19 @@ _pořadí určuje důležitost_
  - Automatické párování plateb @peci1
    - Chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
    - Parsování hotové, teď je v procesu párování.
- - Uzavřené registrace budou mít možnost potvrzení pracovníkem registrace jako “Schválené” @tomtomklima
- - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email s těmito informacemi @tomtomklima
- - Logování Exceptions do logu při vypnutém debuggu @tomtomklima
- - Přidat přezdívku mezi údaje
- - **diskuze** - Implementovat korektně modály @Cactucs
- - Schvalování registrací pracovníkem na jeden klik @tomtomklima
- - **diskuze** - Dát pryč page “login only”
  - Generování údajů místa bydliště pro logistiku
+ - Logování Exceptions do logu při vypnutém debuggu @tomtomklima
+ - **diskuze** - Implementovat korektně modály @Cactucs
+ - **diskuze** - Dát pryč page “login only”
+ - Přidat přezdívku mezi údaje účastníků
  - Generování Badges s danými informacemi
- - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
  - Multilanguage (čeština + angličtina + ?maďarština)
  - refactor souboru `routes.php` -> inspirace https://www.reddit.com/r/PHP/comments/3w4c5k/slim_3_whats_the_best_way_to_organize_routes/
+ - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
  - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
  - *diskuze* - nabalíčkování jednotlivých modulů pro použití dalšími projekty
- - Další druhy účastníků
-   - Guests, Core Team, Contingent Chief, Registration Chief, Staff ...
+ - přidat další druhy účastníků
+   - Guests, Core Team, Contingent Chief, Registration Chief (současný admin), Staff ...
  - *diskuze* - poskytování možnosti výběru programů
  - Pořešení rolí slušněji než teď - pomocí roles-permissions
  - Migrace na Azure
@@ -60,5 +57,7 @@ _pořadí určuje důležitost_
  - Aplikace loguje uzavření registrace, schválení, payment
  - Aplikace má nasazené a otestované https pro všechny odkazy i maily
  - Aplikace má nofollow pro search engines
- - Přepínání do test módu na jeden feature switch
- - Generování zdravotnických informací pro předání zdravotníkům na akci
+ - Přepínání do test módu na jeden settings switch
+ - Generování zdravotnických informací pro předání zdravotníkům na akci (potřeba dokončit export do CSV)
+ - Uzavřené registrace mají možnost potvrzení pracovníkem registrace jako `approved`
+ - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email se všemi platebními informacemi

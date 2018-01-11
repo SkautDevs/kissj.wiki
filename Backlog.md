@@ -2,6 +2,7 @@
 _pořadí určuje důležitost_
 
  - Přidat mail o zamítnutí účastníka @tomtomklima
+ - Přidat přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (open, closed, approved, paid)
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
  - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
  - Automatické párování plateb @peci1

@@ -1,7 +1,6 @@
 ## TODO
 _pořadí určuje důležitost_
 
- - Přidat mail o zamítnutí účastníka @tomtomklima
  - Přidat přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (open, closed, approved, paid)
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
  - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
@@ -29,6 +28,7 @@ _pořadí určuje důležitost_
  - Přidání vlastního CSS (jednoho souboru), které upraví UI podle akce
 
 ## Implementováno
+ - Přidat mail o zamítnutí účastníka @tomtomklima
  - Účastník se registruje přes svůj email + na email přijde přihlašovací link
  - Účastník se přihlašuje vložením emailu a dostáním přihlašovacího linku
  - Účastník se může odhlásit

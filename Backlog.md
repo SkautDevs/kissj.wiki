@@ -1,7 +1,8 @@
 ## TODO
 _pořadí určuje důležitost_
 
- - Přidat přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (open, closed, approved, paid)
+ - Přidat přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (open, closed, approved, paid) @tomtomklima
+ - Možnost přidávání plateb ručně
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
  - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
  - Automatické párování plateb @peci1

@@ -1,7 +1,6 @@
 ## TODO
 _pořadí určuje důležitost_
 
- - Možnost přidávání plateb ručně
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
  - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
  - Automatické párování plateb @peci1
@@ -9,6 +8,7 @@ _pořadí určuje důležitost_
    - Parsování hotové, teď je v procesu párování.
  - Generování údajů místa bydliště pro logistiku
  - Logování Exceptions do logu při vypnutém debuggu @tomtomklima
+ - vyčistit a srovnat logování - určit, co a jak je třeba logovat
  - **diskuze** - Implementovat korektně modály @Cactucs
  - **diskuze** - Dát pryč page “login only”
  - Přidat přezdívku mezi údaje účastníků
@@ -63,4 +63,6 @@ _pořadí určuje důležitost_
  - Generování zdravotnických informací pro předání zdravotníkům na akci (potřeba dokončit export do CSV)
  - Uzavřené registrace mají možnost potvrzení pracovníkem registrace jako `approved`
  - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email se všemi platebními informacemi
- - Na dashboardu admina se zobrazuje přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (closed, approved, paid) @tomtomklima
+ - Na dashboardu admina se zobrazuje přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (closed, approved, paid)
+ - Platby je možnost potvrzovat přijetí ručně
+ - Při potvrzení přijetí platby je automaticky poslán mail

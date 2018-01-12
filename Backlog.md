@@ -1,7 +1,6 @@
 ## TODO
 _pořadí určuje důležitost_
 
- - Přidat přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (open, closed, approved, paid) @tomtomklima
  - Možnost přidávání plateb ručně
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs
  - Polyfill pro browsery nativně nepodporující `input type=”date”` @Cactucs
@@ -64,3 +63,4 @@ _pořadí určuje důležitost_
  - Generování zdravotnických informací pro předání zdravotníkům na akci (potřeba dokončit export do CSV)
  - Uzavřené registrace mají možnost potvrzení pracovníkem registrace jako `approved`
  - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email se všemi platebními informacemi
+ - Na dashboardu admina se zobrazuje přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (closed, approved, paid) @tomtomklima

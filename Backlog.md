@@ -6,7 +6,6 @@ _pořadí určuje důležitost_
  - Automatické párování plateb @peci1
    - Chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
    - Parsování hotové, teď je v procesu párování.
- - Generování údajů místa bydliště pro logistiku
  - Logování Exceptions do logu při vypnutém debuggu @tomtomklima
  - vyčistit a srovnat logování - určit, co a jak je třeba logovat
  - **diskuze** - Implementovat korektně modály @Cactucs
@@ -60,9 +59,11 @@ _pořadí určuje důležitost_
  - Aplikace má nasazené a otestované https pro všechny odkazy i maily
  - Aplikace má nofollow pro search engines
  - Přepínání do test módu na jeden settings switch
- - Generování zdravotnických informací pro předání zdravotníkům na akci
  - Uzavřené registrace mají možnost potvrzení pracovníkem registrace jako `approved`
  - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email se všemi platebními informacemi
  - Na dashboardu admina se zobrazuje přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (closed, approved, paid)
  - Platby je možnost potvrzovat přijetí ručně
  - Při potvrzení přijetí platby je automaticky poslán mail
+ - Generování CSV zdravotnických informací pro předání zdravotníkům na akci
+ - Generování CSV údajů místa bydliště pro logistiku
+ - Generování CSV všech ůdajů pro registraci akce

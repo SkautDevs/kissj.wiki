@@ -6,7 +6,6 @@ _pořadí určuje důležitost_
  - Automatické párování plateb @peci1
    - Chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
    - Parsování hotové, teď je v procesu párování.
- - Logování Exceptions do logu při vypnutém debuggu @tomtomklima
  - vyčistit a srovnat logování - určit, co a jak je třeba logovat
  - **diskuze** - Implementovat korektně modály @Cactucs
  - **diskuze** - Dát pryč page “login only”
@@ -67,3 +66,4 @@ _pořadí určuje důležitost_
  - Generování CSV zdravotnických informací pro předání zdravotníkům na akci
  - Generování CSV údajů místa bydliště pro logistiku
  - Generování CSV všech ůdajů pro registraci akce
+ - Exceptions se korektně loggují do souboru při produkčním módu

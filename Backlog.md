@@ -60,7 +60,7 @@ _pořadí určuje důležitost_
  - Aplikace má nasazené a otestované https pro všechny odkazy i maily
  - Aplikace má nofollow pro search engines
  - Přepínání do test módu na jeden settings switch
- - Generování zdravotnických informací pro předání zdravotníkům na akci (potřeba dokončit export do CSV)
+ - Generování zdravotnických informací pro předání zdravotníkům na akci
  - Uzavřené registrace mají možnost potvrzení pracovníkem registrace jako `approved`
  - Po schválení registrace se automaticky vygeneruje platba (částka a VS) a odešle se email se všemi platebními informacemi
  - Na dashboardu admina se zobrazuje přehled o stavu registrace pro admina - počet možných + počty o jednotlivých stavech (closed, approved, paid)

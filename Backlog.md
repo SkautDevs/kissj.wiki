@@ -6,24 +6,23 @@ _pořadí určuje důležitost_
  - Automatické párování plateb @peci1
    - Chroustání CSV, protože ústředí používá jen jeden účet (nechce/nemůže víc) a potřebuje to stejně spárovat v něčem jménem Money
    - Parsování hotové, teď je v procesu párování.
- - vyčistit a srovnat logování - určit, co a jak je třeba logovat
  - **diskuze** - Implementovat korektně modály @Cactucs
  - **diskuze** - Dát pryč page “login only”
- - Přidat přezdívku mezi údaje účastníků
+ - Multilanguage (čeština + angličtina + slovenština + ?maďarština)
  - Generování Badges s danými informacemi
- - Multilanguage (čeština + angličtina + ?maďarština)
  - refactor souboru `routes.php` -> inspirace https://www.reddit.com/r/PHP/comments/3w4c5k/slim_3_whats_the_best_way_to_organize_routes/
  - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
- - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
- - *diskuze* - nabalíčkování jednotlivých modulů pro použití dalšími projekty
+ - Přidat přezdívku mezi údaje účastníků
  - přidat další druhy účastníků
    - Guests, Core Team, Contingent Chief, Registration Chief (současný admin), Staff ...
+ - *diskuze* - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
  - *diskuze* - poskytování možnosti výběru programů
  - Pořešení rolí slušněji než teď - pomocí roles-permissions
  - Migrace na Azure
    - K tomu nastavit CI
  - Poksytování jako služba - každý má možnost si zaregistrovat svou akci v KISSJ a použít ji
- - Přidání vlastního CSS (jednoho souboru), které upraví UI podle akce
+   - Přidání vlastního CSS (jednoho souboru), které upraví UI podle akce
+ - *diskuze* - nabalíčkování jednotlivých modulů pro použití dalšími projekty
 
 ## Implementováno
  - Přidat mail o zamítnutí účastníka @tomtomklima
@@ -66,4 +65,4 @@ _pořadí určuje důležitost_
  - Generování CSV zdravotnických informací pro předání zdravotníkům na akci
  - Generování CSV údajů místa bydliště pro logistiku
  - Generování CSV všech ůdajů pro registraci akce
- - Exceptions se korektně loggují do souboru při produkčním módu
+ - Exceptions se při produkčním módu korektně loggují do souboru

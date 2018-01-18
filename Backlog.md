@@ -11,17 +11,19 @@ _pořadí určuje důležitost_
  - Multilanguage (čeština + angličtina + slovenština + ?maďarština)
  - Generování Badges s danými informacemi
  - refactor souboru `routes.php` -> inspirace https://www.reddit.com/r/PHP/comments/3w4c5k/slim_3_whats_the_best_way_to_organize_routes/
- - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme
- - Přidat přezdívku mezi údaje účastníků
+ - Feature Toggles - Možnost zapínání a vypínání features, které chceme/nechceme (příprava na vybírání funkcí si při použití as service)
+ - Přidat přezdívku mezi údaje všech účastníků (nepovinně)
  - přidat další druhy účastníků
    - Guests, Core Team, Contingent Chief, Registration Chief (současný admin), Staff ...
+ - možnost zapínat a vypínat jednotlivé druhy účastníků
  - *diskuze* - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
  - *diskuze* - poskytování možnosti výběru programů
- - Pořešení rolí slušněji než teď - pomocí roles-permissions
+ - Pořešení rolí slušněji než teď - nejlépe pomocí roles-permissions
  - Migrace na Azure
-   - K tomu nastavit CI
- - Poksytování jako služba - každý má možnost si zaregistrovat svou akci v KISSJ a použít ji
+   - K tomu nastavit CI (unit testy, PHPstan, ?buildění)
+ - Poksytování jako služba - každý má možnost si zaregistrovat svou akci v KISSJ @tomtomklima branch `multievent`
    - Přidání vlastního CSS (jednoho souboru), které upraví UI podle akce
+   - Přidání vlastní ikonky/obrázku do záhlaví
  - *diskuze* - nabalíčkování jednotlivých modulů pro použití dalšími projekty
 
 ## Implementováno

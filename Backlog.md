@@ -16,18 +16,17 @@ _pořadí určuje důležitost_
  - přidat další druhy účastníků
    - Guests, Core Team, Contingent Chief, Registration Chief (současný admin), Staff ...
  - možnost zapínat a vypínat jednotlivé druhy účastníků
- - *diskuze* - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
- - *diskuze* - poskytování možnosti výběru programů
+ - **diskuze** - “Eshop” - zatrhávání předmětů a připočtení peněz za tyto předměty
+ - **diskuze** - poskytování možnosti výběru programů
  - Pořešení rolí slušněji než teď - nejlépe pomocí roles-permissions
  - Migrace na Azure
-   - K tomu nastavit CI (unit testy, PHPstan, ?buildění)
+   - K tomu nastavit CI (unit testy, PHPstan, CD)
  - Poksytování jako služba - každý má možnost si zaregistrovat svou akci v KISSJ @tomtomklima branch `multievent`
    - Přidání vlastního CSS (jednoho souboru), které upraví UI podle akce
    - Přidání vlastní ikonky/obrázku do záhlaví
  - *diskuze* - nabalíčkování jednotlivých modulů pro použití dalšími projekty
 
 ## Implementováno
- - Přidat mail o zamítnutí účastníka @tomtomklima
  - Účastník se registruje přes svůj email + na email přijde přihlašovací link
  - Účastník se přihlašuje vložením emailu a dostáním přihlašovacího linku
  - Účastník se může odhlásit
@@ -67,4 +66,5 @@ _pořadí určuje důležitost_
  - Generování CSV zdravotnických informací pro předání zdravotníkům na akci
  - Generování CSV údajů místa bydliště pro logistiku
  - Generování CSV všech ůdajů pro registraci akce
- - Exceptions se při produkčním módu korektně loggují do souboru
+ - Exceptions se při produkčním módu loggují do souboru
+ - Přidat mail o zamítnutí účastníka

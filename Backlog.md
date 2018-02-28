@@ -1,4 +1,6 @@
 ## TODO
+> Použávej issues
+
 _pořadí určuje důležitost_
 
  - Údaje účastníků (participant, PL, IST) jsou validovány front-endem - _chybí validace tel. čísla_ podle regexu `/^\+?\d+$/` @Cactucs

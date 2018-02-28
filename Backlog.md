@@ -1,5 +1,5 @@
 ## TODO
-> Použávej issues
+> Používej issues
 
 _pořadí určuje důležitost_
 

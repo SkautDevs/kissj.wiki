@@ -23,3 +23,4 @@ it has to be put into system to get it fully functional and to most beautiful st
  - link for GDPR anywhere on the web, but preferably on event website - participants will be agreeing with this text
  - main contact mail for registration team
  - any changes in translation texts specific for event - mainly emails
+ - is login done via email, SkautIS or both?

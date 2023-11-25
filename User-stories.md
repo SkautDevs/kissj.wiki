@@ -118,6 +118,9 @@
  4. approve troop leader also approves the troop itself with all troop participants
  4. troop leader obtain an email with payment information
 
+## Lock troop
+ 1. The moment a group is locked, the troop leader and troop participant cannot unlock again.
+
 ## Deny participant
  1. as admin, login into admin dashboard
  2. click to "Approving participants" button

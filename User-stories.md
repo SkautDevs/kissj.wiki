@@ -13,10 +13,14 @@
  1. in kissj dashboard, click "Edit details" button
  2. fill all participant details
  3. click "Save" button
- 4. in dashboard click "Lock registration"
- 5. check "I agree" checkbox
- 6. click Lock registration
- 7. wait for approving email from orgs
+
+### Lock registration
+ 1. in dashboard click "Lock registration"
+ 2. check "I agree" checkbox
+ 3. click Lock registration
+ 4. wait for approving email from orgs
+
+
  
 ### Approve
  1. as admin, login into admin dashboard

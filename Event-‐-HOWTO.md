@@ -19,6 +19,7 @@ it has to be put into system to get it fully functional and to most beautiful st
  - prefix for variable symbol (optional)
  - IBAN for payment QRs
  - bank API read-only token (optional), for enabling automatic bank payments
+ - if receipt is allowed and if so, check if wording is good and how image of sign and stamp looks
  - event main website
  - link for GDPR anywhere on the web, but preferably on event website - participants will be agreeing with this text
  - main contact mail for registration team

@@ -17,7 +17,7 @@ it has to be put into system to get it fully functional and to most beautiful st
  - how long participants have for the payment (default is 14 days)
  - bank account number for showing where to pay
  - prefix for variable symbol (optional)
- - IBAN for payment QRs
+ - IBAN for payment QRs (can be generated fe. at [ČNB calculator](https://www.cnb.cz/en/payments/iban/iban-calculator-czech-republic/))
  - bank API read-only token (optional), for enabling automatic bank payments
  - if receipt is allowed and if so, check if wording is good and how image of sign and stamp looks
  - event main website

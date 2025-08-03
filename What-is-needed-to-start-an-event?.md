@@ -15,6 +15,7 @@ All following information has to be put into system to get it fully functional a
    - in total
    - all roles separated, 
    - participants in patrols/troops if needed
+ - pre-registration is allowed?
  - bank account number for paying event fee
  - payments currency
  - variable symbol prefix - rest will be randomized for the security purposes

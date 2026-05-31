@@ -21,6 +21,8 @@ All following information has to be put into system to get it fully functional a
  - variable symbol prefix - rest will be randomized for the security purposes
  - IBAN for generating payment QRs needed even for CZ-only events - can be generated at https://www.cnb.cz/en/payments/iban/iban-calculator-czech-republic/
  - (optional) bank API read-only token for enabling automatic bank payments - currently fully supported bank is Fio, others can be implemented
+ - App-id token - Only if you want to allow login via SkautIs. It is possible to retrieve such token at https://ws.skautis.cz/zadost based on further specification from the Kissj Team.
+
 
 
 ## event-type information

@@ -14,16 +14,16 @@ Answer the Part 2 items too, even if the answer is "default is fine".
 - **Contact e-mail**: participants write to it
 - **Rules + GDPR link**: one public link, must not move
 - **Logo**: PNG, transparent, ~250 px
-- **Registration admin**: name + e-mail
-
-### Dates
-
-- **Filling-in opens**: not enforced; in practice when we create the event and you publish the link
-- **Finalizing opens**: the date you announce publicly
+- **Registration date to lock**: the date to announce publicly
 
 ### Roles
 
-**patrols** (leader fills in the group) · **troops** (leader gets a code, participants join with it) · **ISTs** · **guests** · **organizing team** (private link)
+- **patrols** (leader fills in the group)
+- **troops** (leader gets a code, participants join with it)
+- **ISTs**
+- **guests** (in progress)
+- **organizing team** (private link)
+- **technical team leader** (private link, leader fill entire team)
 
 ### Capacity (counts finalized registrations only)
 
@@ -61,6 +61,7 @@ Answer the Part 2 items too, even if the answer is "default is fine".
 
 - **Methods**: e-mail link + skautIS · *development*
 - **skautIS membership**: not checked · *development*
+- **Registration admin**: registration@kissj.net
 
 ### Form fields
 
